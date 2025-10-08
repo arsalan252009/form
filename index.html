@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 4</title>
+  </head>
+  <style>
+    h1 {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 50px;
+    }
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    form {
+      border: 1px solid rgb(0, 0, 0);
+      border-radius: 5px;
+      padding: 0px 40px 40px 10px;
+      background-color: rgb(243, 240, 235);
+    }
+    .text {
+      font-size:30px;
+    }
+    .input {
+      padding: 08px;
+      font-size: larger;
+    }
+    ::placeholder {
+      font-size: large;
+    }
+    button[type="submit"] {
+      font-size: larger;
+      border-radius: 4px;
+      font-weight: bold;
+      padding: 10px;
+      background-color: rgb(55, 231, 55);
+      cursor: pointer;
+    }
+    button[type="reset"] {
+      font-size: larger;
+      font-weight: bold;
+      padding: 10px;
+      border-radius: 4px;
+      cursor: pointer;
+      background-color: rgb(255, 93, 93);
+    }
+    input[type="file"]{
+        font-size: larger;
+    }
+  </style>
+  <body>
+    <form enctype="multipart/form-data">
+      <h1>Form</h1>
+      <label class="text"> Name:</label>
+      <input class="input" type="text" required placeholder="Enter your name" />
+      <br /><br />
+      <br />
+
+      <label class="text"> Email:</label>
+      <input
+        class="input"
+        type="email"
+        placeholder="e.g. abc@gmail.com"
+        required
+      />
+      <br /><br />
+      <br />
+
+      <label class="text"> Phone no. :</label>
+      <input
+        class="input"
+        type="number"
+        placeholder="e.g. 03123456789"
+        required
+      />
+      <br /><br />
+      <br />
+
+      <label class="text">Select your city</label>
+      <select name="dropdown list" class="input">
+        <option>Select</option>
+        <option>Karachi</option>
+        <option>Lahore</option>
+        <option>Hyderabad</option>
+        <option>Islamabad</option>
+        <option>Faisalabad</option>
+        <option>Rawalpindi</option>
+      </select>
+
+      <br /><br />
+      <br />
+
+      <input  type="file" />
+      <br /><br />
+      <br />
+
+      <label class="text">Gender:</label> <br />
+      <label><input type="radio" name="gender" />Male</label>
+      <label><input type="radio" name="gender" />Female</label>
+      <label><input type="radio" name="gender" />Other</label>
+      <br /><br />
+      <br />
+
+      <label class="text">Interests:</label> <br />
+      <label><input type="checkbox" />Sports</label>
+      <label><input type="checkbox" />Reading</label>
+      <label><input type="checkbox" />Writing</label>
+      <label><input type="checkbox" />Music</label>
+
+      <br /><br />
+      <br />
+
+      <textarea
+        placeholder="Enter your Comment here.."
+        rows="6"
+        cols="40"
+      ></textarea>
+      <br /><br />
+      <br />
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>
